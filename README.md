@@ -8,18 +8,22 @@ flip cards for the terms, and a short self-test written from the lesson itself.
 
 Live: **https://englishclub22.github.io/interactive-lessons/**
 
+![Paste any lesson, get a page students work through](screenshot-lessonspark.png)
+
+![The lesson editor on the left, the student page on the right](screenshot-editor.png)
+
 - Free. No account, no ads, no analytics, no server.
 - Any subject, any language. Right to left is detected from the text.
 - Three ways to share: a link that carries the whole lesson, an offline HTML file, or just read it on screen.
 - Photos and scans are read on the device with [tesseract.js](https://tesseract.projectnaptha.com/);
-  PDF text comes from [pdf.js](https://mozilla.github.io/pdf.js/). Both are loaded from a CDN only when needed.
+ PDF text comes from [pdf.js](https://mozilla.github.io/pdf.js/). Both are loaded from a CDN only when needed.
 
 ## How it works
 
 1. **Give it the lesson.** Paste the text, upload a PDF with selectable text, or upload a photo
-   (JPG, PNG, WebP) or a scanned PDF. For photos, pick the language: English, Arabic, or both.
+ (JPG, PNG, WebP) or a scanned PDF. For photos, pick the language: English, Arabic, or both.
 2. **Check it.** The converter writes a plain-text layout you can edit, and the preview follows as you type.
-   Anything it could not read is listed in plain words next to the preview.
+ Anything it could not read is listed in plain words next to the preview.
 3. **Share it.** Copy the link or download the offline file.
 
 ## The lesson format
@@ -66,4 +70,9 @@ then gets a score and a review of every question.
 - Nothing is uploaded. Conversion, OCR and the self-test all run in the browser.
 - Scanned PDFs are read page by page with OCR, up to six pages at a time.
 - Some PDFs store Arabic glyph by glyph in visual order, so copying the text out gives broken words.
-  LessonSpark notices that and reads the pages with OCR instead.
+ LessonSpark notices that and reads the pages with OCR instead.
+
+## Using it in your classroom
+
+Free for teachers, and the code is open for educational use: run it as it is, translate the
+interface, or change the format for your own lessons.
